@@ -1,0 +1,14 @@
+
+const hamburger = document.getElementById("hamburger");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const closeMenu = document.getElementById("closeMenu");
+
+  hamburger.addEventListener("click", () => {
+    mobileMenu.classList.add("show");
+    mobileMenu.style.right = "0";
+  });
+
+  closeMenu.addEventListener("click", () => {
+    mobileMenu.classList.remove("show");
+    mobileMenu.style.right = "-100%";
+  });

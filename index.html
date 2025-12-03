@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+<header>
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <div class="header">
+    <div class="navbar">
+
+      <div class="navbar-icon">
+        <img src="header-icon.svg" alt="" />
+      </div>
+
+      <!-- MENU (hidden on mobile) -->
+      <div class="navbar-links" id="mobileMenu">
+        <div class="close-icon" id="closeMenu">
+          <i class="fa-solid fa-xmark"></i>
+        </div>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Everything</a></li>
+          <li><a href="#">Groceries</a></li>
+          <li><a href="#">Juice</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      
+      <div class="navbar-buttons">
+        <ul>
+          <li><a href="#" id="link1">$0.00</a></li>
+          <li><a href="#" id="link2"><i class="fa-solid fa-cart-arrow-down"></i></a></li>
+          <li><a href="#" id="link3"><i class="fa-solid fa-user"></i></a></li>
+
+        
+          <li class="hamburger" id="hamburger">
+            <i class="fa-solid fa-bars"></i>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+
+    <!-- hero-section -->
+    <div class="background-image"></div>
+    <div class="background-image2"></div>
+    <div class="hero-section">
+      <div class="image-container">
+        <img src="hero-image.png" alt="" />
+      </div>
+      <div class="content-container">
+        <div class="content-image">
+          <img src="content-image.png" alt="" />
+        </div>
+        <div class="content-heading6"><h6>Best Quality Products</h6></div>
+        <div class="content-heading1"><h1>Join The Organic Movement!</h1></div>
+        <div class="content-text">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit
+            tellus, luctus nec ullamcorper mattis, pulvinar dapibus leo.
+          </p>
+        </div>
+        <div class="content-button">
+          <button>
+            <span
+              ><i class="fa-solid fa-cart-shopping" id="cart-icon"></i> SHOP
+              NOW</span
+            >
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- services section -->
+    <div class="services">
+      <div class="shipping">
+        <div class="icon">
+          <i class="fa-solid fa-truck"></i>
+        </div>
+        <div class="text">
+          <h2>Free Shipping</h2>
+          <h5>Above $5 Only</h5>
+        </div>
+      </div>
+      <div class="certified">
+        <div class="icon">
+          <i class="fa-solid fa-address-book"></i>
+        </div>
+        <div class="text">
+          <h2>Certified Organic</h2>
+          <h5>100% Guarantee</h5>
+        </div>
+      </div>
+      <div class="savings">
+        <div class="icon">
+          <i class="fa-solid fa-money-bill-1"></i>
+        </div>
+        <div class="text">
+          <h2>Huge Savings</h2>
+          <h5>At Lowest Price</h5>
+        </div>
+      </div>
+      <div class="return">
+        <div class="icon">
+          <i class="fa-solid fa-recycle"></i>
+        </div>
+        <div class="text">
+          <h2>Easy Returns</h2>
+          <h5>No Questions Asked</h5>
+        </div>
+      </div>
+    </div>
+
+    <!-- product selling section -->
+    <div class="selling-products">
+      <div class="text-container">
+        <h1>Best Selling Products</h1>
+        <img src="content-image.png" alt="" />
+      </div>
+      <div class="product-cards">
+        <div class="product-card1">
+          <div class="product-image1">
+            <img src="product-image1.jpg" alt="" width="300px" height="300px" />
+          </div>
+          <div class="product-details">
+            <p>Groceries</p>
+            <h4>Assorted Coffee</h4>
+            <p>
+              <i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i>
+            </p>
+            <h5>$35.00</h5>
+          </div>
+        </div>
+        <div class="product-card2">
+          <div class="product-image2">
+            <img src="product-image2.jpg" alt="" width="300px" height="300px" />
+          </div>
+          <div class="product-details">
+            <p>Groceries</p>
+            <h4>Hand Sanitizer</h4>
+            <p>
+              <i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i>
+            </p>
+            <h5>$15.00</h5>
+          </div>
+        </div>
+        <div class="product-card3">
+          <div class="product-image3">
+            <img src="product-image3.jpg" alt="" width="300px" height="300px" />
+          </div>
+          <div class="product-details">
+            <p>Groceries</p>
+            <h4>Handpicked Red Chillies</h4>
+            <p>
+              <i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i>
+            </p>
+            <h5>$19.00</h5>
+          </div>
+        </div>
+        <div class="product-card4">
+          <div class="product-image4">
+            <img src="product-image4.jpg" alt="" width="300px" height="300px" />
+          </div>
+          <div class="product-details">
+            <p>Groceries</p>
+            <h4>Natural Extracted Olive Oil</h4>
+            <p>
+              <i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i>
+            </p>
+            <h5>
+              <span><del>$34.00</del></span> $35.00
+            </h5>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- selling product 2 -->
+    <div class="selling-products2">
+      <div class="selling-products2-1">
+        <h1>Farm Fresh Fruits</h1>
+        <p>I am text block. Click edit button to change this tex em ips.</p>
+        <button>SHOP NOW <i class="fa-solid fa-arrow-right-long"></i></button>
+        <img src="product2-image1.jpg" alt="" width="300px" height="200px" />
+      </div>
+      <div class="selling-products2-2">
+        <h1>Fresh Vegetables</h1>
+        <p>I am text block. Click edit button to change this tex em ips.</p>
+        <button>SHOP NOW <i class="fa-solid fa-arrow-right-long"></i></button>
+        <img src="product2-image2.jpg" alt="" width="300px" height="200px" />
+      </div>
+      <div class="selling-products2-3">
+        <h1>Organic Legume</h1>
+        <p>I am text block. Click edit button to change this tex em ips.</p>
+        <button>SHOP NOW <i class="fa-solid fa-arrow-right-long"></i></button>
+        <img src="product2-image3.jpg" alt="" width="300px" height="200px" />
+      </div>
+    </div>
+
+    <!-- off section -->
+    <div class="off-section">
+      <div class="container1">
+        <h1>Get 25% Off On Your First Purchase!</h1>
+        <button>
+          <span
+            ><i class="fa-solid fa-cart-shopping" id="cart-icon"></i> SHOP
+            NOW</span
+          >
+        </button>
+      </div>
+      <div class="container2">
+        <h1>Try It For Free. No Registration Needed.</h1>
+      </div>
+    </div>
+
+    <!-- Trending Products -->
+    <div class="selling-products">
+      <div class="text-container">
+        <h1>Trending Products</h1>
+        <img src="content-image.png" alt="" />
+      </div>
+      <div class="product-cards">
+        <div class="product-card1">
+          <div class="product-image1">
+            <img src="product-image1.jpg" alt="" width="300px" height="300px" />
+          </div>
+          <div class="product-details">
+            <p>Groceries</p>
+            <h4>Assorted Coffee</h4>
+            <p>
+              <i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i>
+            </p>
+            <h5>$35.00</h5>
+          </div>
+        </div>
+        <div class="product-card2">
+          <div class="product-image2">
+            <img src="product-image2.jpg" alt="" width="300px" height="300px" />
+          </div>
+          <div class="product-details">
+            <p>Groceries</p>
+            <h4>Hand Sanitizer</h4>
+            <p>
+              <i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i>
+            </p>
+            <h5>$15.00</h5>
+          </div>
+        </div>
+        <div class="product-card3">
+          <div class="product-image3">
+            <img src="product-image3.jpg" alt="" width="300px" height="300px" />
+          </div>
+          <div class="product-details">
+            <p>Groceries</p>
+            <h4>Handpicked Red Chillies</h4>
+            <p>
+              <i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i>
+            </p>
+            <h5>$19.00</h5>
+          </div>
+        </div>
+        <div class="product-card4">
+          <div class="product-image4">
+            <img src="product-image4.jpg" alt="" width="300px" height="300px" />
+          </div>
+          <div class="product-details">
+            <p>Groceries</p>
+            <h4>Natural Extracted Olive Oil</h4>
+            <p>
+              <i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i
+              ><i class="fa-regular fa-star"></i>
+            </p>
+            <h5>
+              <span><del>$34.00</del></span> $35.00
+            </h5>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- custom reviews -->
+    <div class="custom-reviews">
+      <div class="text-container">
+        <h1>Custom Reviews</h1>
+        <img src="content-image.png" alt="" />
+      </div>
+      <div class="card-container">
+        <div class="review-card1">
+          <p>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </p>
+          <p>
+            Click edit button to change this text. Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper
+            mattis, pulvinar dapibus leo.
+          </p>
+          <div>
+            <div><img src="review-profile1.png" alt="" /></div>
+            <div><h4>Mila Kunis</h4></div>
+          </div>
+        </div>
+        <div class="review-card2">
+          <h1>Deal Of The Day 15% Off On All Vegetables!</h1>
+          <p>I am text block. Click edit button to change this tex em ips.</p>
+          <button>SHOP NOW <i class="fa-solid fa-arrow-right-long"></i></button>
+        </div>
+        <div class="review-card3">
+          <p>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </p>
+          <p>
+            Click edit button to change this text. Lorem ipsum dolor sit amet,
+            consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper
+            mattis, pulvinar dapibus leo.
+          </p>
+
+          <div>
+            <div><img src="review-profile2.png" alt="" /></div>
+            <div><h4>Mike Sendler</h4></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- brand section -->
+    <div class="brands">
+      <ul>
+        <li><h3>Featured Brands:</h3></li>
+        <li><img src="brand-icon.png" alt="" /></li>
+        <li><img src="brand-icon.png" alt="" /></li>
+        <li><img src="brand-icon.png" alt="" /></li>
+        <li><img src="brand-icon.png" alt="" /></li>
+      </ul>
+      
+    </div>
+
+    <!-- footer section -->
+    <div class="footer">
+      <div>
+        <div class="top-container">
+          <div>
+            <h2>Website</h2>
+            <ul>
+              <li><a href="#">About</a></li>
+              <li><a href="#">Everything</a></li>
+              <li><a href="#">Groceries</a></li>
+              <li><a href="#">Juice</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Quick Links</h2>
+            <ul>
+              <li><a href="#">Know More About Us</a></li>
+              <li><a href="#">Visit Store</a></li>
+              <li><a href="#">Let's Connect</a></li>
+              <li><a href="#">Locate Stores</a></li>
+              
+            </ul>
+          </div>
+        </div>
+      <div class="copyright-container">
+        
+        <div class="copyrights">
+          <div class="copyrights-text">
+            <p>Copyright&copy;2025|hillmora.com</p>
+          </div>
+          <div class="social-icons">
+            <ul>
+              <li><a href="#"><i class="fa-brands fa-slack"></i></a></li>
+              <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+              <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+              <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>  
+      </div>
+    </div>
+  </body>
+
+  <script src="script.js"></script>
+</html>
